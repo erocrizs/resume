@@ -93,6 +93,10 @@ Jul 2017 – Mar 2021
 
 **BS Computer Science, Specialization in Interactive Multimedia** — Ateneo de Manila University, 2017 · Cum Laude, Dean's List (6 semesters)
 
+## Certifications
+
+**Professional Scrum Master I (PSM I)** — Scrum.org, Dec 2026 · [scrum.org/certificates/1368818](https://www.scrum.org/certificates/1368818)
+
 ## Achievements & Leadership
 
 - **Competitive programming:** 3rd-ranked Philippine team, ACM ICPC Manila Regionals 2016; Ateneo Programming Varsity, 2014–2017.
